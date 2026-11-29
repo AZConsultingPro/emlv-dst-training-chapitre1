@@ -131,3 +131,18 @@ EXTRA.microHints = {
   13:["Une charge non décaissée et un besoin de financement accru ont des effets opposés.","Réintégrez 10 au résultat, puis déduisez le besoin supplémentaire."],
   14:["Une position finale combine un solde initial et les mouvements de la période.","Additionnez les trois flux avec leurs signes avant de les rattacher aux 40 k€ de départ."]
 };
+const MICRO_READ = {
+  2:"le stock diminue de 7 k€ entre les deux dates",
+  3:"155 k€ restent pour financer les charges autres que le coût vendu",
+  4:"l’entreprise crée 137 k€ après consommation de services achetés",
+  5:"l’activité dégage 38 k€ avant l’usure des biens et le financement",
+  6:"42 k€ subsistent après la prise en compte de l’utilisation du matériel",
+  7:"le solde financier de −4 k€ ramène le résultat courant à 39 k€",
+  8:"l’entreprise dégage un bénéfice comptable de 39 k€",
+  9:"les ventes reculent de 8 % par rapport à la première période",
+  10:"pour 100 € de ventes, il reste 32,50 € après le coût des marchandises vendues",
+  11:"l’entreprise conserve 4,40 € de bénéfice pour 100 € de ventes",
+  12:"15 € sur 100 € de ventes couvrent le coût du personnel",
+  13:"l’activité apporte 24 k€ après financement de la hausse du BFR",
+  14:"la trésorerie diminue de 7 k€ et atteint 33 k€"
+};
