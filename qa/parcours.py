@@ -69,3 +69,15 @@ with sync_playwright() as pw:
  assert not errors,errors
  ok('Aucune exception JavaScript dans les trois contextes testés.')
  browser.close()
+
+# Verify the respondent page as a signed-out student; simply opening it creates no response.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(executable_path=__import__('shutil').which('google-chrome'),headless=True,args=['--no-sandbox'])
+ anon=browser.new_context()
+ public_form="https://docs.google.com/forms/d/e/1FAIpQLScKbeDaUo48UEEtUICiWjMsG6jM2Ko9JLYdRQApEYSU3fGmoA/viewform"
+ page=anon.new_page()
+ page.goto(public_form,wait_until='domcontentloaded')
+ assert page.get_by_role('textbox').count()==22, 'Les champs doivent être ouverts hors connexion.'
+ assert page.get_by_role('button',name=re.compile(r'^(submit|envoyer)$',re.I)).count()==1
+ print('Google Forms : 22 champs et bouton Envoyer accessibles hors connexion.')
+ browser.close()
